@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# pii-redaction-data-governance-cli
-=======
 # PII Redaction & Data Governance CLI
 
 A policy-driven Python CLI for scanning CSV datasets for PII, applying deterministic redaction (`drop`, `hash`, `mask`, `keep`), generating JSON audit reports, and gating CI/CD runs on high- or critical-risk findings.
