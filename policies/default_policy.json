@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "fail_on_high_risk": true,
+  "fields": {
+    "email": {"action": "mask", "risk": "high"},
+    "phone": {"action": "mask", "risk": "high"},
+    "national_id": {"action": "hash", "risk": "critical"},
+    "card_number": {"action": "drop", "risk": "critical"},
+    "full_name": {"action": "hash", "risk": "medium"}
+  }
+}
+
