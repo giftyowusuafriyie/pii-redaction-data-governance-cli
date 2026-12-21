@@ -1,4 +1,4 @@
-# PII Redaction & Data Governance CLI
+﻿# PII Redaction & Data Governance CLI
 
 A policy-driven Python CLI for scanning CSV datasets for PII, applying deterministic redaction (`drop`, `hash`, `mask`, `keep`), generating JSON audit reports, and gating CI/CD runs on high- or critical-risk findings.
 
@@ -12,4 +12,3 @@ A policy-driven Python CLI for scanning CSV datasets for PII, applying determini
 ```powershell
 python -m unittest discover -s tests -v
 python -m src.cli --input sample_data\customers.csv --policy policies\default_policy.json --output-csv reports\redacted.csv --report-json reports\audit.json
->>>>>>> 9155989 (Build PII redaction and data governance CLI with audit reporting and tests)
